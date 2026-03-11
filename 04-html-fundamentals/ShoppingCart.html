@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Earth through the Lens</title>
+
+</head>
+
+<body>
+
+    <!--heading and subheading-->
+    <header>
+        <h1>Earth Through the Lens</h1>
+        <h2>Travel Photography and High Quality Prints</h2>
+    </header>
+
+    <!--Navigation bar including logo and navigation links-->
+    <nav class="navbar">
+        <div class="logo">Sarah Adams</div>
+
+        <ul class="navmenu">
+            <li><a href="#" class="navlink">Home</a></li>
+            <li><a href="#" class="navlink">Blog</a></li>
+            <li> <a href="#" class="navlink">About Me</a></li>
+            <li> <a href="#" class="navlink">Custom Prints</a></li>
+
+        </ul>
+
+        <!-- aria-label enables accessibility for screen readers-->
+        <button class="cart-button" aria-label="Shopping cart">
+            <svg viewBox="-1.5 0 19 19" xmlns="http://www.w3.org/2000/svg" class="cart-icon">
+                <path
+                    d="M14.252 4.59a.924.924 0 0 1 .921.92v3.602a1.048 1.048 0 0 1-.916 1.017l-8.511.883a.573.573 0 0 1-.145.019.577.577 0 1 0 0 1.154h8.488a.563.563 0 1 1 0 1.126h-.91a1.03 1.03 0 1 1-1.104 0H6.849a1.03 1.03 0 1 1-1.104 0H5.6a1.703 1.703 0 1 1 0-3.406.585.585 0 0 1 .128.014L3.111 3.911H1.39a.563.563 0 1 1 0-1.125h2.09a.562.562 0 0 1 .515.337l.64 1.466h9.617z" />
+            </svg>
+        </button>
+    </nav>
+
+
+    <main>
+        <!--image container holds images as individual articles-->
+        <section class="image-container">
+            <!--image gallery, description and basket section, represented by each article-->
+            <article class="image">
+                <img src="OceanPhoto.jpg" alt="Coast of Greenland">
+                <div class="image-content">
+                    <h3>Freezing Greenland Coast</h3>
+                    <p>This was from a fabulous trip to the coast of Greenland with my family. The water was lovely but
+                        very
+                        cold!</p>
+                    <!--aria-label specifies which photo is being added to cart-->
+                    <button class="btn" aria-label="Add Coast of Greenland photograph to basket">Add to Basket</button>
+                </div>
+            </article>
+
+            <article class="image">
+                <img src="BridgePhoto.jpg" alt="Golden Gate Bridge">
+                <div class="image-content">
+                    <h3>Golden Gate Bridge</h3>
+                    <p>A picture of the Golden Gate Bridge. New York! New York!</p>
+                    <button class="btn" aria-label="Add Golden Gate Brigde photograph to basket">Add to Basket</button>
+                </div>
+            </article>
+
+            <article class="image">
+                <img src="ValleyPhoto.jpg" alt="River Valley in Greenland">
+                <div class="image-content">
+                    <h3>River Valley in Greenland</h3>
+                    <p>Another great photo from Greenland. It's a river valley where a glacier used to be.</p>
+                    <button class="btn" aria-label="Add River Valley in Greenland photograph to basket">Add to
+                        Basket</button>
+                </div>
+            </article>
+
+            <article class="image">
+                <img src="WaterfallPhoto.jpg" alt="Beautiful waterfall">
+                <div class="image-content">
+                    <h3>Beautiful Waterfall</h3>
+                    <p>The waterfall made such a lovely sound. I could have fallen asleep!</p>
+                    <button class="btn" aria-label="Add Beautiful waterfall photograph to basket">Add to
+                        Basket</button>
+                </div>
+            </article>
+
+        </section>
+
+        <!--Divider png image-->
+        <div class="divider">
+            <img src="Divider.png" alt="">
+        </div>
+    </main>
+
+
+    <!--Page footer for credits-->
+    <footer>
+        The Wandering Photographer © 2018
+    </footer>
+</body>
+
+</html>

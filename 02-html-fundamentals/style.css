@@ -1,0 +1,66 @@
+/* set the background color for the entire HTML page */
+html {
+    background-color: #5C469C;
+}
+
+
+/* Styling the body with background color, rounded border, margin and padding */
+body {
+    background-color: #0A2647;
+    border: 3px solid rgb(248, 248, 248);
+    border-top-right-radius: 50px;
+    border-top-left-radius: 50px;
+    margin-top: 40px;
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 30px;
+    padding: 30px;
+
+}
+
+/* Styling the main heading */
+h1 {
+    color: #D4ADFC;
+    text-align: center;
+    font-size: 70px;
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* styling the sub headings */
+h2 {
+    color: #D4ADFC;
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* styling the heading in the box */
+h3 {
+    color: #0A2647;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+/* Paragraph styles */
+p {
+    color: #D4ADFC;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Styling the text inside the box */
+#diff {
+    font-size: 100%;
+    color: #0A2647;
+    font-weight: 100;
+}
+
+/* Styling the box containing the highlighted funfact */
+.box {
+    background-color: #D4ADFC;
+    border: 2px solid rgb(248, 248, 248);
+    border-radius: 10px;
+    margin: 20px;
+    padding: 25px;
+}
